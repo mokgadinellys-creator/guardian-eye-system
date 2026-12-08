@@ -7,4 +7,3 @@ Static site (no build step). Open `index.html` in a browser.
 - `script.js` – 3D tilt effects
 - `logo.jpg` – logo
 
-To host free: push to GitHub, then Settings > Pages > deploy from the `main` branch root.
