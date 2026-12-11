@@ -4,6 +4,6 @@ if(rm)return;
 var sc=document.getElementById('scene'),st=document.getElementById('stage');
 if(sc&&st){sc.addEventListener('pointermove',function(e){var r=sc.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;st.style.setProperty('--ry',(x*40)+'deg');st.style.setProperty('--rx',(-y*40)+'deg')});sc.addEventListener('pointerleave',function(){st.style.setProperty('--ry','-14deg');st.style.setProperty('--rx','8deg')})}
 document.querySelectorAll('.card').forEach(function(c){
-c.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var r=c.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='rotateY('+(x*12)+'deg) rotateX('+(-y*12)+'deg) translateZ(10px)'});
+c.addEventListener('pointermove',function(e){if(e.pointerType==='touch')return;var r=c.getBoundingClientRect();var x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform='perspective(900px) rotateY('+(x*12)+'deg) rotateX('+(-y*12)+'deg)'});
 c.addEventListener('pointerleave',function(){c.style.transform=''})});
 })();
