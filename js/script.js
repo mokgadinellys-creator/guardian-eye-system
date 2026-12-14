@@ -1,4 +1,11 @@
 (function(){
+if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
+document.querySelectorAll('a[href^="tel:"]').forEach(function(a){
+a.addEventListener('click',function(){var t=a.textContent,n='+27 64 225 0405';
+try{navigator.clipboard.writeText(n).catch(function(){})}catch(e){}
+a.textContent=n+' (copied)';setTimeout(function(){a.textContent=t},3000)})})
+})();
+(function(){
 var rm=matchMedia('(prefers-reduced-motion: reduce)').matches;
 if(rm)return;
 var sc=document.getElementById('scene'),st=document.getElementById('stage');
